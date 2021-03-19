@@ -1,1 +1,6 @@
-Welcome to the hackiebox_cfw_ng wiki!
+# Home - Wiki HackieboxNG
+
+
+***
+
+**Attention, do not edit the wiki directly. It is generated automatically from the master branch!**
